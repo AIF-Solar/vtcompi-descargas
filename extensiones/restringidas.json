@@ -1,0 +1,21 @@
+{
+ "firma": {
+  "algoritmo": "RSA-SHA256",
+  "emisor": "VTCompi",
+  "valor": "Cj7xgQMlpV/L23kSQ3N5hO080fEZzOWJGjue/eaFQgnvyX5BfsHqNZOZISILF29LCjy0hT3Wqx12NP2vn1kZ0aiVBsEb/neW2rDGQ5qyEA/Xpl5WtoWAi5FlZVPERtP7pX7UcetXQUM530okhvilAv+w4s3QQvayRBf6wbMPtOemYv3BTp7po2qpuBNMaev1mSsWlW6S80F4lD4uOkURQ+UYZwURl04sHRtMvdpPhlx+zCV9F9JlR4ZCPqarkLFrudOZESK5Kw8C7HMShVfR0VVmqdq8JC1A4gwC9ZmTMVq0+0EVXaZEh3rVbk8tAzTOFIfydyYPiGWd26363+sD+01BRdeovOWG0ZC+yAOFp+S7T1rwnruf5vFKW8K/z5ICIYxGTmp42UxtlLGUqTgO2CO6zo+Tky9RzTt8hrmMVLm/RyiRcAskDll9ea77vKQJ7TmLBDun2hP6IfpYITkGMYMHUXdMDzzYnVGfrhomUjxcjjtfmQJvMAGgXFtFNKG8"
+ },
+ "restringidas": {
+  "emitida": "2026-12-05T00:07:21+00:00",
+  "extensiones": {
+   "nominas_delfa": [
+    "241915541b70783e84d4c3f487e9337048a0836c1e07a4b6a59686a2b44846b9",
+    "2bab20cee8d22faa5917b6128d35eed51c6167687db2cabb5418dc113bb8155f",
+    "61bd78da2ce549af964c79621f39c25183973d97b78c771c82aa1fb12d671df2",
+    "8e1e4c2fbc9b9fd9459f924c26a9b428adaafcfcfcce67bf6ece958800ff2f0b",
+    "a2147b37bc19585c3a2267fdbc85536dd57a6496afc61ad180c7ca0d78766562"
+   ]
+  },
+  "formato": 1,
+  "huella": "sha256 de «vtcompi-licencia-vtc-v1:» + número (sólo cifras, sin ceros a la izquierda)"
+ }
+}
