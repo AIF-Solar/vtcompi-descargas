@@ -37,10 +37,10 @@
       "version": "—",
       "categoria": "Conductores",
       "precio": "Próximamente",
-      "resumen": "La nómina y los incentivos de cada conductor, calculados con lo que ha hecho en el mes.",
-      "descripcion": "La parte variable sale sola de los datos que ya tiene el programa.\n\n- **Base y complementos** de cada conductor.\n- **Incentivos** por facturación, por €/hora o por horas, con tramos configurables.\n- **Descuentos**: lo que no entregó en efectivo, el uso indebido confirmado en la Revisión.\n- Hoja del mes por conductor, lista para la gestoría.",
+      "resumen": "Las nóminas y los incentivos de tus conductores, calculados a la medida de cómo se gestiona tu flota.",
+      "descripcion": "Cada flota paga a sus conductores a su manera. Esta función se diseña para la tuya, con los datos que VTCompi ya tiene de cada mes.\n\n- **Nómina** del convenio, con tu jornada, tus pluses y tus incidencias.\n- **Incentivos** con tus reglas: por facturación, por €/hora o por horas, con tus tramos.\n- **Bonos y descuentos** que use tu flota, semana a semana o por mes.\n- Hoja del mes por conductor y **Excel para tu gestoría**.\n\nPara pedirla, pulsa **«Me interesa…»** y cuéntanos en el formulario cómo calculas hoy la nómina y los incentivos: con eso la preparamos para tu flota.",
       "icono": "icono.png",
-      "motivo": "Aún no está hecha. Si te interesa, pídela: así sé por dónde empezar."
+      "motivo": "Se hace a medida de cada flota. Pídela con «Me interesa…» y cuéntanos cómo pagas hoy a tus conductores."
     }
   ]
 }
