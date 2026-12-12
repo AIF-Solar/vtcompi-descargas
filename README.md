@@ -4,21 +4,30 @@ Aquí sólo están los **paquetes** de VTCompi, tu asistente VTC, para que el
 programa pueda buscar e instalar sus versiones nuevas, y el catálogo de sus
 extensiones. El código no está en este repositorio.
 
-Cada versión está en [Releases](../../releases):
+La versión más reciente está siempre en [Releases → la última](../../releases/latest);
+todas, en [Releases](../../releases).
+
+**El programa**
 
 | Paquete | Para |
 |---|---|
 | `VTCompi-Setup.exe` | **Windows 10/11: el instalador** (programa y mantenimiento, con sus accesos en el menú Inicio) |
 | `VTCompi-Windows.zip` | Windows, sin instalar: el programa |
 | `VTCompi-mantenimiento-Windows.zip` | Windows, sin instalar: copias, restauración y credenciales |
+| `VTCompi-macOS-AppleSilicon.zip` | **Mac con chip Apple** (M1 en adelante) |
+| `VTCompi-mantenimiento-macOS-AppleSilicon.zip` | Mac con chip Apple: el mantenimiento |
 | `VTCompi-X.Y.Z-macOS-intel.zip` | Mac con Intel |
 | `VTCompi-mantenimiento-X.Y.Z-macOS-intel.zip` | Mac con Intel: el mantenimiento |
-| `VTCompi-macOS-AppleSilicon.zip` | Mac con chip Apple (M1, M2…), cuando esté |
-| `sha256.txt` | La huella de cada paquete, para comprobarlo |
 
-**Mac con chip Apple:** mientras no haya paquete propio, la versión de Intel
-funciona en ellos (macOS la abre con Rosetta) y se actualiza sola con la de
-Intel.
+**El servidor**, para una oficina con varios puestos
+
+| Paquete | Para |
+|---|---|
+| `VTCompi-Servidor-Setup.exe` | **Windows 10/11: el instalador del servidor** (como servicio de Windows, en Docker o los dos) |
+| `VTCompi-Servidor-Docker.tar.gz` | La imagen de Docker del servidor, para un NAS o un equipo con Linux |
+| `VTCompi-Servidor-Docker-compose.yaml` | La configuración para arrancar esa imagen |
+
+Y en cada versión, `sha256.txt`: la huella de cada paquete, para comprobarlo.
 
 Las versiones marcadas como *pre-release* son pruebas: se pueden descargar,
 pero el programa no se actualiza a ellas.
